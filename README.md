@@ -64,5 +64,139 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-iKawn is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://platform.ikawn.com/
+iKawn provides the Mirror live virtual try‑on platform, enabling developers to integrate real‑time 3‑D fitting, photo‑based try‑on, and video editing into e‑commerce, retail kiosks, and agency white‑label solutions. SDKs are available for JavaScript browsers, Swift iOS, and Kotlin Android, supporting Mirror‑1 and Mirror‑Pro‑1 models. The API offers session management, usage tracking, photo processing, and credit‑based billing, with detailed documentation and quick‑start guides for rapid integration.
+
+**Areas:** Company · Virtual-try-on · SDKs · API · E-commerce
+
+## iKawn on APIs.io
+
+Everything profiled for iKawn is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/ikawn-com/](https://apis.io/providers/ikawn-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [iKawn Mirror API](https://apis.io/apis/ikawn-com/ikawn-mirror-api/) — Server-side REST API for live virtual try‑on, video editing and photo jobs. Provides session management, usage tracking, photo processing, and credit‑based…
+- [iKawn Mirror API API](https://apis.io/apis/ikawn-com/ikawn-mirror-api-api/) — Server-side REST API for live virtual try-on, video editing and photo jobs. Use the hosted browser SDK for streaming. Only pass scoped session credentials…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [CreatePhoto](https://apis.io/schemas/ikawn-com/ikawn-com-create-photo/)
+- [CreateSession](https://apis.io/schemas/ikawn-com/ikawn-com-create-session/)
+- [Photo](https://apis.io/schemas/ikawn-com/ikawn-com-photo/)
+- [Session](https://apis.io/schemas/ikawn-com/ikawn-com-session/)
+- [SessionList](https://apis.io/schemas/ikawn-com/ikawn-com-session-list/)
+- [Usage](https://apis.io/schemas/ikawn-com/ikawn-com-usage/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Ikawn Com Context](https://apis.io/jsonld/ikawn-com/ikawn-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [iKawn API Rules](https://apis.io/rules/ikawn-com/ikawn-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [iKawn Authentication](https://apis.io/security/ikawn-com/ikawn-com-authentication/)
+- [iKawn Domain Security](https://apis.io/security/ikawn-com/ikawn-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [iKawn Plans Pricing](https://apis.io/plans/ikawn-com/ikawn-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://platform.ikawn.com/)
+- [Documentation](https://platform.ikawn.com/documentation)
+- [Getting started](https://platform.ikawn.com/documentation/mobile#react-native-sdk)
+- [API reference](https://platform.ikawn.com/documentation/api-reference)
+- [Pricing](https://ikawn.com/mirror/pricing/)
+- [Support](https://platform.ikawn.com/support)
+- [Changelog](https://platform.ikawn.com/documentation/releases)
+- [Blog](https://ikawn.com/blog/)
+- [Terms of service](https://ikawn.com/terms-and-conditions/)
+- [Privacy policy](https://platform.ikawn.com/privacy)
+- [Status](https://platform.ikawn.com/status/)
+
+## API Evangelist rating
+
+**Kin Score 60.1** — strong · rubric 0.43.0 · scored 2026-12-25
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 60.3 |
+| Contract governance | 79.1 |
+| Operational transparency | 28.6 |
+| Developer ergonomics | 60.5 |
+| Access clarity | 59.1 |
+
+**Agent readiness 33.7** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | documented (partial credit) |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 18.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/ikawn-com/](https://apis.io/providers/ikawn-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for iKawn: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/ikawn-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
